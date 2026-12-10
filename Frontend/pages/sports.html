@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Sports | Athletix</title>
+
+    <link rel="stylesheet" href="../assets/Css/Style.css">
+    <link rel="stylesheet" href="../assets/Css/sports.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="../index.html" class="logo">
+                <i class="fa-solid fa-bolt"></i>
+                ATHLETIX<span>.</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="sports.html" class="active">Sports</a></li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="shop.html">Shop</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Get Started</a>
+            </div>
+
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- PAGE HERO -->
+    <section class="sports-hero">
+        <div class="container">
+            <span>DISCOVER YOUR PASSION</span>
+            <h1>Explore <strong>Sports</strong></h1>
+            <p>
+                Find your favorite game, discover sports facilities
+                and get ready to play.
+            </p>
+
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a>
+                <i class="fa-solid fa-angle-right"></i>
+                <span>Sports</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SPORTS LISTING -->
+    <section class="all-sports section-padding">
+        <div class="container">
+
+            <div class="sports-title">
+                <div>
+                    <span class="section-tag">CHOOSE YOUR GAME</span>
+                    <h2>Available Sports</h2>
+                    <p>Explore different sports and find a place to play.</p>
+                </div>
+            </div>
+
+            <!-- SEARCH -->
+            <div class="sports-search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                    type="text"
+                    id="sportSearch"
+                    placeholder="Search your favorite sport...">
+            </div>
+
+            <!-- SPORTS GRID -->
+            <div class="all-sports-grid" id="sportsGrid">
+
+                <div class="game-card" data-name="futsal football">
+                    <div class="game-image">
+                        <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=700" alt="Football and futsal">
+                        <span>Popular</span>
+                    </div>
+                    <div class="game-info">
+                        <h3>Football / Futsal</h3>
+                        <p>Enjoy the excitement of team football.</p>
+                        <a href="facilities.html?sport=futsal">
+                            Explore Facilities <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="game-card" data-name="basketball">
+                    <div class="game-image">
+                        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=700" alt="Basketball">
+                    </div>
+                    <div class="game-info">
+                        <h3>Basketball</h3>
+                        <p>Challenge yourself on the basketball court.</p>
+                        <a href="facilities.html?sport=basketball">
+                            Explore Facilities <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="game-card" data-name="tennis">
+                    <div class="game-image">
+                        <img src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=700" alt="Tennis">
+                    </div>
+                    <div class="game-info">
+                        <h3>Tennis</h3>
+                        <p>Improve your skills and enjoy every match.</p>
+                        <a href="facilities.html?sport=tennis">
+                            Explore Facilities <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="game-card" data-name="table tennis ping pong">
+                    <div class="game-image">
+                        <img src="https://images.unsplash.com/photo-1611251135345-18c56206b863?w=700" alt="Table Tennis">
+                    </div>
+                    <div class="game-info">
+                        <h3>Table Tennis</h3>
+                        <p>Fast-paced action and exciting rallies.</p>
+                        <a href="facilities.html?sport=table-tennis">
+                            Explore Facilities <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="game-card" data-name="badminton">
+                    <div class="game-image">
+                        <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=700" alt="Badminton">
+                    </div>
+                    <div class="game-info">
+                        <h3>Badminton</h3>
+                        <p>Enjoy an energetic badminton session.</p>
+                        <a href="facilities.html?sport=badminton">
+                            Explore Facilities <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="game-card" data-name="cricket">
+                    <div class="game-image">
+                        <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=700" alt="Cricket">
+                    </div>
+                    <div class="game-info">
+                        <h3>Cricket</h3>
+                        <p>Gather your team and enjoy the game.</p>
+                        <a href="facilities.html?sport=cricket">
+                            Explore Facilities <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="no-results" id="noResults">
+                No sports found. Try another search.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container cta-content">
+            <span>LET'S GET MOVING</span>
+            <h2>Find Your Game. Book Your Arena.</h2>
+            <p>Your next sporting experience is just one click away.</p>
+            <a href="facilities.html" class="cta-btn">
+                Explore Facilities
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-about">
+                    <a href="../index.html" class="logo footer-logo">
+                        <i class="fa-solid fa-bolt"></i>
+                        ATHLETIX<span>.</span>
+                    </a>
+                    <p>
+                        Your all-in-one sports booking platform.
+                        Discover facilities, book games and explore sports equipment.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="../index.html">Home</a>
+                    <a href="sports.html">Sports</a>
+                    <a href="facilities.html">Facilities</a>
+                    <a href="booking.html">Booking</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Our Services</h3>
+                    <a href="shop.html">Sports Shop</a>
+                    <a href="cart.html">Shopping Cart</a>
+                    <a href="register.html">Create Account</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Contact</h3>
+                    <p><i class="fa-solid fa-envelope"></i> info@athletix.com</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Kathmandu, Nepal</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2026</span> Athletix. All Rights Reserved.</p>
+                <p>Designed for Sports Enthusiasts.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="../assets/JS/main.js"></script>
+    <script src="../assets/JS/sports.js"></script>
+
+</body>
+</html>

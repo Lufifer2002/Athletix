@@ -1,0 +1,956 @@
+
+/* =========================================
+   ATHLETIX - GLOBAL STYLES
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --primary: #b7f53b;
+    --primary-dark: #a0dc2d;
+    --dark: #101820;
+    --dark-light: #17232e;
+    --dark-card: #1c2a36;
+    --white: #ffffff;
+    --gray: #a8b1ba;
+    --light-bg: #f5f7f8;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.section-padding {
+    padding: 90px 0;
+}
+
+
+/* =========================================
+   NAVIGATION BAR
+========================================= */
+
+.header {
+    width: 100%;
+    background: var(--dark);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 900;
+    color: var(--white);
+    letter-spacing: -1px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.logo i {
+    color: var(--primary);
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #d1d7dd;
+    font-size: 14px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.cart-icon {
+    color: var(--white);
+    font-size: 18px;
+    transition: var(--transition);
+}
+
+.cart-icon:hover {
+    color: var(--primary);
+}
+
+.login-btn {
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.login-btn:hover {
+    color: var(--primary);
+}
+
+.register-btn {
+    background: var(--primary);
+    color: var(--dark);
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 800;
+    transition: var(--transition);
+}
+
+.register-btn:hover,
+.primary-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-3px);
+}
+
+.menu-toggle {
+    display: none;
+    color: var(--white);
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 650px;
+    background:
+        linear-gradient(90deg,
+            rgba(9, 18, 27, 0.96) 0%,
+            rgba(9, 18, 27, 0.80) 48%,
+            rgba(9, 18, 27, 0.15) 100%),
+        url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1800')
+        center/cover no-repeat;
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 80px 0;
+}
+
+.hero-text {
+    max-width: 690px;
+}
+
+.hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 6vw, 78px);
+    line-height: 1.08;
+    font-weight: 900;
+    letter-spacing: -3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero-text > p {
+    color: #d2d8de;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 580px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 800;
+    transition: var(--transition);
+}
+
+.primary-btn {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+.secondary-btn {
+    border: 1px solid rgba(255,255,255,0.6);
+    color: var(--white);
+}
+
+.secondary-btn:hover {
+    background: var(--white);
+    color: var(--dark);
+}
+
+.hero-stats {
+    display: flex;
+    gap: 55px;
+    margin-top: 65px;
+    flex-wrap: wrap;
+}
+
+.hero-stats h3 {
+    font-size: 27px;
+    color: var(--primary);
+    font-weight: 900;
+}
+
+.hero-stats span {
+    font-size: 12px;
+    color: #c4ccd3;
+}
+
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.section-tag {
+    color: #79ad19;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    color: var(--dark);
+}
+
+.section-heading p {
+    color: #77818a;
+    font-size: 14px;
+    margin-top: 7px;
+}
+
+.view-all {
+    color: #547d13;
+    font-size: 13px;
+    font-weight: 800;
+    white-space: nowrap;
+    transition: var(--transition);
+}
+
+.view-all:hover {
+    color: var(--dark);
+}
+
+
+/* =========================================
+   SPORTS CATEGORIES
+========================================= */
+
+.sports-section {
+    background: var(--light-bg);
+}
+
+.sports-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.sport-card {
+    height: 310px;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    display: block;
+    background: var(--dark);
+}
+
+.sport-card img {
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+.sport-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(5, 12, 19, 0.95),
+        rgba(5, 12, 19, 0.05) 80%
+    );
+}
+
+.sport-card:hover img {
+    transform: scale(1.1);
+}
+
+.sport-card-content {
+    position: absolute;
+    bottom: 25px;
+    left: 22px;
+    z-index: 2;
+    color: var(--white);
+}
+
+.sport-card-content h3 {
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.sport-card-content span {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   FEATURED FACILITIES
+========================================= */
+
+.facilities-section {
+    background: var(--white);
+}
+
+.facility-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.facility-card {
+    border: 1px solid #e7ebee;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: var(--transition);
+    background: var(--white);
+}
+
+.facility-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.09);
+}
+
+.facility-image {
+    height: 230px;
+    position: relative;
+    overflow: hidden;
+}
+
+.facility-image img {
+    height: 100%;
+    transition: var(--transition);
+}
+
+.facility-card:hover .facility-image img {
+    transform: scale(1.05);
+}
+
+.facility-label {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    background: var(--primary);
+    color: var(--dark);
+    padding: 6px 13px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.facility-info {
+    padding: 22px;
+}
+
+.facility-info h3 {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 9px;
+}
+
+.facility-info > p {
+    color: #7b858e;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.facility-info > p i {
+    color: #80b820;
+    margin-right: 5px;
+}
+
+.facility-bottom {
+    border-top: 1px solid #edf0f2;
+    padding-top: 17px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.price {
+    font-size: 17px;
+    font-weight: 900;
+    color: var(--dark);
+}
+
+.price small {
+    font-size: 11px;
+    color: #89929a;
+    font-weight: 500;
+}
+
+.book-btn {
+    background: var(--dark);
+    color: var(--white);
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 800;
+    transition: var(--transition);
+}
+
+.book-btn:hover {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+.demo-note {
+    color: #929ba3;
+    font-size: 11px;
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   SHOP SECTION
+========================================= */
+
+.shop-section {
+    background: var(--dark);
+    color: var(--white);
+}
+
+.shop-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.shop-text h2 {
+    font-size: 53px;
+    line-height: 1.15;
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin-bottom: 22px;
+}
+
+.shop-text h2 span {
+    color: var(--primary);
+}
+
+.shop-text p {
+    color: #b3bdc5;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.shop-image {
+    height: 390px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.shop-image img {
+    height: 100%;
+}
+
+
+/* =========================================
+   WHY CHOOSE ATHLETIX
+========================================= */
+
+.why-section {
+    background: var(--light-bg);
+}
+
+.centered {
+    display: block;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    background: var(--white);
+    padding: 35px 25px;
+    border-radius: 9px;
+    border: 1px solid #e8ecef;
+    transition: var(--transition);
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+}
+
+.feature-card > i {
+    font-size: 30px;
+    color: #78ad1d;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #7e8891;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   CTA SECTION
+========================================= */
+
+.cta-section {
+    background: var(--primary);
+    padding: 75px 0;
+    text-align: center;
+    color: var(--dark);
+}
+
+.cta-content > span {
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.cta-content h2 {
+    font-size: 38px;
+    font-weight: 900;
+    margin: 10px 0;
+}
+
+.cta-content p {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--dark);
+    color: var(--white);
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 800;
+    transition: var(--transition);
+}
+
+.cta-btn:hover {
+    background: #263746;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    background: #0b1219;
+    color: var(--white);
+    padding: 75px 0 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 45px;
+    padding-bottom: 55px;
+}
+
+.footer-logo {
+    margin-bottom: 20px;
+}
+
+.footer-about p {
+    color: #929da6;
+    font-size: 12px;
+    line-height: 1.9;
+    max-width: 290px;
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    height: 36px;
+    width: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1b2834;
+    color: var(--white);
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.footer-links h3 {
+    font-size: 15px;
+    margin-bottom: 9px;
+}
+
+.footer-links a,
+.footer-links p {
+    color: #929da6;
+    font-size: 12px;
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--primary);
+}
+
+.footer-links p i {
+    color: var(--primary);
+    margin-right: 7px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #26313b;
+    padding: 22px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #89939c;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN - TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-actions {
+        gap: 12px;
+    }
+
+    .sports-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .shop-content {
+        gap: 35px;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: 72px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: var(--dark);
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 5%;
+        gap: 22px;
+        border-top: 1px solid #293642;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-actions {
+        margin-left: auto;
+        margin-right: 20px;
+    }
+
+    .register-btn {
+        display: none;
+    }
+
+    .hero {
+        min-height: 600px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 49px;
+        letter-spacing: -2px;
+    }
+
+    .hero-stats {
+        gap: 25px;
+        margin-top: 45px;
+    }
+
+    .hero-stats h3 {
+        font-size: 23px;
+    }
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .facility-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .shop-content {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-text h2 {
+        font-size: 43px;
+    }
+
+    .shop-image {
+        height: 300px;
+    }
+
+    .cta-content h2 {
+        font-size: 30px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE DEVICES
+========================================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .nav-actions {
+        gap: 12px;
+        margin-right: 15px;
+    }
+
+    .login-btn {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 570px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero-text > p {
+        font-size: 13px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-stats {
+        gap: 18px;
+    }
+
+    .hero-stats h3 {
+        font-size: 20px;
+    }
+
+    .hero-stats span {
+        font-size: 10px;
+    }
+
+    .sports-grid,
+    .facility-grid,
+    .features-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sport-card {
+        height: 260px;
+    }
+
+    .facility-image {
+        height: 220px;
+    }
+
+    .shop-text h2 {
+        font-size: 37px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+    .cta-content h2 {
+        font-size: 26px;
+    }
+
+}

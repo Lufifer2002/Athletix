@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Facility | Athletix</title>
+
+    <link rel="stylesheet" href="../assets/Css/Style.css">
+    <link rel="stylesheet" href="../assets/Css/booking.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="../index.html" class="logo">
+                <i class="fa-solid fa-bolt"></i>
+                ATHLETIX<span>.</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="sports.html">Sports</a></li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="booking.html" class="active">Booking</a></li>
+                <li><a href="shop.html">Shop</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Get Started</a>
+            </div>
+
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="booking-section">
+        <div class="container">
+
+            <div class="booking-heading">
+                <span class="section-tag">RESERVE YOUR GAME</span>
+                <h1>Book Your <span>Game</span></h1>
+                <p>Choose your preferred date and time to reserve your sports facility.</p>
+            </div>
+
+            <div class="booking-layout">
+
+                <!-- Booking Form -->
+                <div class="booking-form">
+
+                    <h2>Booking Details</h2>
+
+                    <form id="bookingForm">
+
+                        
+<div class="form-group">
+    <label for="sport">Select Sport</label>
+    <select id="sport" required>
+        <option value="">Choose a sport</option>
+        <option value="futsal">Futsal</option>
+        <option value="basketball">Basketball</option>
+        <option value="tennis">Tennis</option>
+        <option value="badminton">Badminton</option>
+        <option value="table-tennis">Table Tennis</option>
+        <option value="cricket">Cricket</option>
+    </select>
+</div>
+
+<div class="form-group">
+    <label for="facility">Select Facility</label>
+    <select id="facility" required disabled>
+        <option value="">Select a sport first</option>
+    </select>
+</div>
+
+
+                        <div class="form-group">
+                            <label for="bookingDate">Booking Date</label>
+                            <input type="date" id="bookingDate" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="timeSlot">Select Time Slot</label>
+                            <select id="timeSlot" required>
+                                <option value="">Choose a time slot</option>
+                                <option value="6:00 AM - 7:00 AM">6:00 AM - 7:00 AM</option>
+                                <option value="7:00 AM - 8:00 AM">7:00 AM - 8:00 AM</option>
+                                <option value="8:00 AM - 9:00 AM">8:00 AM - 9:00 AM</option>
+                                <option value="9:00 AM - 10:00 AM">9:00 AM - 10:00 AM</option>
+                                <option value="4:00 PM - 5:00 PM">4:00 PM - 5:00 PM</option>
+                                <option value="5:00 PM - 6:00 PM">5:00 PM - 6:00 PM</option>
+                                <option value="6:00 PM - 7:00 PM">6:00 PM - 7:00 PM</option>
+                                <option value="7:00 PM - 8:00 PM">7:00 PM - 8:00 PM</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="duration">Duration</label>
+                            <select id="duration" required>
+                                <option value="1">1 Hour</option>
+                                <option value="2">2 Hours</option>
+                                <option value="3">3 Hours</option>
+                            </select>
+                        </div>
+
+                        <h2 class="customer-title">Customer Information</h2>
+
+                        <div class="form-group">
+                            <label for="customerName">Full Name</label>
+                            <input type="text" id="customerName" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customerEmail">Email Address</label>
+                            <input type="email" id="customerEmail" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customerPhone">Phone Number</label>
+                            <input type="tel" id="customerPhone" placeholder="Enter your phone number" required>
+                        </div>
+
+                        <button type="submit" class="confirm-booking-btn">
+                            Continue to Payment
+                        </button>
+
+                    </form>
+                </div>
+
+                <!-- Booking Summary -->
+                <aside class="booking-summary">
+
+                    <h2>Booking Summary</h2>
+<div class="summary-item">
+    <span>Sport</span>
+    <strong id="summarySport">Not selected</strong>
+</div>
+                    <div class="summary-item">
+                        <span>Facility</span>
+                        <strong id="summaryFacility">Not selected</strong>
+                    </div>
+
+                    <div class="summary-item">
+                        <span>Date</span>
+                        <strong id="summaryDate">Not selected</strong>
+                    </div>
+
+                    <div class="summary-item">
+                        <span>Time</span>
+                        <strong id="summaryTime">Not selected</strong>
+                    </div>
+
+                    <div class="summary-item">
+                        <span>Duration</span>
+                        <strong id="summaryDuration">1 Hour</strong>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-total">
+                        <span>Total Amount</span>
+                        <strong id="totalAmount">Rs. 0</strong>
+                    </div>
+
+                    <p class="summary-note">
+                        Your booking will be confirmed after successful payment.
+                    </p>
+
+                </aside>
+
+            </div>
+        </div>
+    </main>
+
+     <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-about">
+                    <a href="../index.html" class="logo footer-logo">
+                        <i class="fa-solid fa-bolt"></i>
+                        ATHLETIX<span>.</span>
+                    </a>
+
+                    <p>
+                        Your all-in-one sports booking platform.
+                        Discover facilities, book games and explore sports equipment.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="../index.html">Home</a>
+                    <a href="sports.html">Sports</a>
+                    <a href="facilities.html">Facilities</a>
+                    <a href="booking.html">Booking</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Our Services</h3>
+                    <a href="shop.html">Sports Shop</a>
+                    <a href="cart.html">Shopping Cart</a>
+                    <a href="register.html">Create Account</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Contact</h3>
+                    <p><i class="fa-solid fa-envelope"></i> info@athletix.com</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Kathmandu, Nepal</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2026</span> Athletix. All Rights Reserved.</p>
+                <p>Designed for Sports Enthusiasts.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="../assets/JS/main.js"></script>
+    <script src="../assets/JS/booking.js"></script>
+
+</body>
+</html>
