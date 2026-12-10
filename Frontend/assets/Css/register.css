@@ -1,0 +1,351 @@
+
+/* =========================================
+   REGISTER PAGE
+========================================= */
+
+.register-body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: var(--dark);
+}
+
+.register-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   LEFT PANEL
+========================================= */
+
+.register-left {
+    background:
+        linear-gradient(160deg, rgba(9,18,27,0.92) 0%, rgba(9,18,27,0.75) 100%),
+        url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200')
+        center/cover no-repeat;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.register-left::before {
+    content: '';
+    position: absolute;
+    bottom: -80px;
+    right: -80px;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: rgba(183, 245, 59, 0.06);
+    pointer-events: none;
+}
+
+.reg-logo {
+    font-size: 26px;
+    font-weight: 900;
+    color: var(--white);
+    letter-spacing: -1px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.reg-logo i {
+    color: var(--primary);
+}
+
+.reg-logo span {
+    color: var(--primary);
+}
+
+.reg-left-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+.reg-left-content h2 {
+    font-size: clamp(32px, 3.5vw, 48px);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+}
+
+.reg-left-content h2 span {
+    color: var(--primary);
+}
+
+.reg-left-content > p {
+    color: #a8b5bf;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 360px;
+    margin-bottom: 40px;
+}
+
+.reg-perks {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.reg-perks li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #cdd5db;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.reg-perks li i {
+    color: var(--primary);
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.reg-left-footer {
+    color: #6b7a85;
+    font-size: 13px;
+}
+
+.reg-left-footer a {
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.reg-left-footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   RIGHT PANEL
+========================================= */
+
+.register-right {
+    background: #f7f8fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 40px;
+    overflow-y: auto;
+}
+
+.register-form-box {
+    width: 100%;
+    max-width: 480px;
+}
+
+.form-header {
+    margin-bottom: 32px;
+}
+
+.register-tag {
+    color: #65a30d;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.form-header h1 {
+    font-size: 32px;
+    font-weight: 900;
+    color: #111827;
+    letter-spacing: -1px;
+    margin-bottom: 8px;
+}
+
+.form-header h1 span {
+    color: #84cc16;
+}
+
+.form-header p {
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    color: #374151;
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrapper > i:first-child {
+    position: absolute;
+    left: 14px;
+    color: #9ca3af;
+    font-size: 14px;
+    pointer-events: none;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 13px 14px 13px 40px;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+    color: #111827;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+}
+
+.input-wrapper input:focus {
+    border-color: #84cc16;
+    box-shadow: 0 0 0 3px rgba(132, 204, 22, 0.12);
+}
+
+.input-wrapper input::placeholder {
+    color: #c4c9d0;
+}
+
+.password-wrapper input {
+    padding-right: 46px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    color: #9ca3af;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 0;
+    transition: color 0.2s;
+}
+
+.toggle-password:hover {
+    color: #65a30d;
+}
+
+.register-message {
+    font-size: 13px;
+    margin-bottom: 14px;
+    min-height: 18px;
+}
+
+.register-message.error {
+    color: #dc2626;
+}
+
+.register-message.success {
+    color: #16a34a;
+}
+
+.register-btn {
+    width: 100%;
+    padding: 15px;
+    background: #84cc16;
+    color: #111827;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.register-btn:hover {
+    background: #65a30d;
+    transform: translateY(-2px);
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 22px;
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+.login-link a {
+    color: #65a30d;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+    .register-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .register-left {
+        padding: 40px 30px;
+        min-height: auto;
+    }
+
+    .reg-left-content {
+        padding: 30px 0;
+    }
+
+    .reg-left-content h2 {
+        font-size: 34px;
+    }
+
+    .reg-left-footer {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .register-right {
+        padding: 35px 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .form-header h1 {
+        font-size: 26px;
+    }
+}

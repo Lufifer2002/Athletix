@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart | Athletix</title>
+
+    <link rel="stylesheet" href="../assets/Css/Style.css">
+    <link rel="stylesheet" href="../assets/Css/cart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="../index.html" class="logo">
+                <i class="fa-solid fa-bolt"></i>
+                ATHLETIX<span>.</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="sports.html">Sports</a></li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="shop.html">Shop</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon active">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Get Started</a>
+            </div>
+
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Cart Header -->
+    <section class="cart-hero">
+        <div class="cart-hero-content">
+            <p class="section-tag">YOUR SHOPPING BAG</p>
+            <h1>My <span>Cart</span></h1>
+            <p>Review your sports gear before proceeding.</p>
+        </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="cart-container">
+
+            <div class="cart-heading">
+                <div>
+                    <h2>Shopping Cart</h2>
+                    <p id="cartItemCount">0 items in your cart</p>
+                </div>
+
+                <a href="shop.html" class="continue-shopping">
+                    ← Continue Shopping
+                </a>
+            </div>
+
+            <div class="cart-layout">
+
+                <!-- Cart Products -->
+                <div class="cart-products">
+                    <div class="cart-table-heading">
+                        <span>PRODUCT</span>
+                        <span>PRICE</span>
+                        <span>QUANTITY</span>
+                        <span>TOTAL</span>
+                    </div>
+
+                    <div id="cartItems"></div>
+
+                    <div id="emptyCart" class="empty-cart" hidden>
+                        <div class="empty-cart-icon">🛒</div>
+                        <h3>Your cart is empty</h3>
+                        <p>You haven't added any sports equipment yet.</p>
+                        <a href="shop.html" class="shop-now-btn">Explore Gear Shop</a>
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <aside class="cart-summary" id="cartSummary">
+                    <h2>Order Summary</h2>
+
+                    <div class="summary-row">
+                        <span>Items</span>
+                        <span id="summaryItems">0</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="cartSubtotal">Rs. 0</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Delivery</span>
+                        <span class="free-delivery">Calculated later</span>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <strong id="cartTotal">Rs. 0</strong>
+                    </div>
+
+                    <button type="button" id="checkoutBtn" class="checkout-btn">
+                        Proceed to Checkout →
+                    </button>
+
+                    <p class="secure-note">🔒 Secure checkout coming soon</p>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-about">
+                    <a href="../index.html" class="logo footer-logo">
+                        <i class="fa-solid fa-bolt"></i>
+                        ATHLETIX<span>.</span>
+                    </a>
+                    <p>Your all-in-one sports booking platform. Discover facilities, book games and explore sports equipment.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="../index.html">Home</a>
+                    <a href="sports.html">Sports</a>
+                    <a href="facilities.html">Facilities</a>
+                    <a href="booking.html">Booking</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Our Services</h3>
+                    <a href="shop.html">Sports Shop</a>
+                    <a href="cart.html">Shopping Cart</a>
+                    <a href="register.html">Create Account</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Contact</h3>
+                    <p><i class="fa-solid fa-envelope"></i> info@athletix.com</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Kathmandu, Nepal</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2026</span> Athletix. All Rights Reserved.</p>
+                <p>Designed for Sports Enthusiasts.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="../assets/JS/main.js"></script>
+    <script src="../assets/JS/cart.js"></script>
+</body>
+</html>

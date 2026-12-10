@@ -1,0 +1,369 @@
+
+/* SHOP HERO */
+
+.shop-hero {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(110deg, #07111f, #172b3c);
+    color: #ffffff;
+    padding: 70px 0;
+    box-sizing: border-box;
+}
+
+.shop-hero-content {
+    max-width: 1200px;
+}
+
+.shop-tag {
+    color: #84cc16;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.shop-hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.08;
+    margin: 18px 0;
+    color: #ffffff;
+}
+
+.shop-hero h1 span {
+    color: #a3e635;
+}
+
+.shop-hero p {
+    max-width: 500px;
+    line-height: 1.8;
+    color: #cbd5e1;
+    margin-bottom: 28px;
+}
+
+.shop-hero-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 6px;
+    background: #84cc16;
+    color: #111827;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.shop-hero-btn:hover {
+    background: #a3e635;
+    transform: translateY(-2px);
+}
+
+/* NAVBAR CART */
+
+.shop-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.cart-link {
+    color: inherit;
+    text-decoration: none;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.cart-link span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 21px;
+    height: 21px;
+    padding: 0 5px;
+    border-radius: 50px;
+    background: #84cc16;
+    color: #111827;
+    font-size: 12px;
+}
+
+/* SHOP SECTION */
+
+.shop-section {
+    padding: 75px 0;
+    background: #f8fafc;
+}
+
+.shop-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.shop-heading h2 {
+    color: #111827;
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.shop-heading p {
+    color: #64748b;
+}
+
+/* SEARCH AND FILTERS */
+
+.shop-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-bottom: 25px;
+}
+
+.shop-search input {
+    width: 100%;
+    padding: 16px 18px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.shop-search input:focus {
+    border-color: #84cc16;
+}
+
+.category-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-btn {
+    padding: 10px 18px;
+    border: 1px solid #e2e8f0;
+    border-radius: 30px;
+    background: #ffffff;
+    color: #334155;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #84cc16;
+    border-color: #84cc16;
+    color: #111827;
+}
+
+/* PRODUCT GRID */
+
+.product-results {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.product-card {
+    background: #ffffff;
+    border: 1px solid #e8edf2;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.09);
+}
+
+.product-visual {
+    height: 210px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background: linear-gradient(145deg, #e9f5d8, #dce9ef);
+}
+
+.product-emoji {
+    font-size: 90px;
+    filter: drop-shadow(0 10px 8px rgba(0,0,0,0.12));
+}
+
+.product-category {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: #ffffff;
+    color: #334155;
+    border-radius: 20px;
+    padding: 6px 11px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.product-info {
+    padding: 19px;
+}
+
+.product-info h3 {
+    color: #111827;
+    font-size: 17px;
+    margin: 0 0 8px;
+}
+
+.product-description {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.5;
+    min-height: 38px;
+}
+
+.product-price {
+    color: #111827;
+    font-size: 20px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.product-price small {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.product-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.product-actions button {
+    flex: 1;
+    padding: 11px 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.buy-btn {
+    background: #84cc16;
+    color: #111827;
+}
+
+.buy-btn:hover {
+    background: #65a30d;
+}
+
+.rent-btn {
+    background: #172b3c;
+    color: #ffffff;
+}
+
+.rent-btn:hover {
+    background: #29465f;
+}
+
+.no-products {
+    text-align: center;
+    padding: 50px 15px;
+    color: #64748b;
+}
+
+.no-products h3 {
+    color: #111827;
+}
+
+/* BENEFITS */
+
+.shop-benefits {
+    padding: 60px 0;
+    background: #ffffff;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.benefit-card {
+    padding: 25px;
+    border-left: 3px solid #84cc16;
+    background: #f8fafc;
+}
+
+.benefit-card span {
+    color: #84cc16;
+    font-weight: 800;
+    font-size: 14px;
+}
+
+.benefit-card h3 {
+    color: #111827;
+    margin: 12px 0 8px;
+}
+
+.benefit-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+    .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-hero {
+        min-height: 330px;
+    }
+
+    .shop-heading h2 {
+        font-size: 29px;
+    }
+}
+
+@media (max-width: 480px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-filters {
+        gap: 7px;
+    }
+
+    .filter-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .shop-nav-actions {
+        gap: 10px;
+    }
+
+    .shop-hero h1 {
+        font-size: 43px;
+    }
+}

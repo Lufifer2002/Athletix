@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Athletix</title>
+
+    <link rel="stylesheet" href="../assets/Css/Style.css">
+    <link rel="stylesheet" href="../assets/Css/register.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="register-body">
+
+    <div class="register-wrapper">
+
+        <!-- Left Panel -->
+        <div class="register-left">
+            <a href="../index.html" class="reg-logo">
+                <i class="fa-solid fa-bolt"></i> ATHLETIX<span>.</span>
+            </a>
+
+            <div class="reg-left-content">
+                <h2>Your Game.<br>Your Arena.<br>Your <span>Community.</span></h2>
+                <p>Join thousands of athletes booking courts, tracks and fields every day.</p>
+
+                <ul class="reg-perks">
+                    <li><i class="fa-solid fa-circle-check"></i> Instant facility booking</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Real-time slot availability</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Exclusive member discounts</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Access to all sports & venues</li>
+                </ul>
+            </div>
+
+            <div class="reg-left-footer">
+                Already have an account? <a href="login.html">Sign In</a>
+            </div>
+        </div>
+
+        <!-- Right Panel -->
+        <div class="register-right">
+            <div class="register-form-box">
+
+                <div class="form-header">
+                    <span class="register-tag">JOIN THE COMMUNITY</span>
+                    <h1>Create Your <span>Account</span></h1>
+                    <p>Fill in your details to get started.</p>
+                </div>
+
+                <form id="registerForm">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" id="fullName" placeholder="Your full name" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-phone"></i>
+                                <input type="tel" id="phone" placeholder="10-digit number"
+                                       pattern="[0-9]{10}" maxlength="10" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" id="email" placeholder="your@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <div class="input-wrapper password-wrapper">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="password"
+                                   placeholder="Min. 8 characters" minlength="8" required>
+                            <button type="button" class="toggle-password" data-target="password">
+                                <i class="fa-solid fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <div class="input-wrapper password-wrapper">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="confirmPassword"
+                                   placeholder="Re-enter your password" required>
+                            <button type="button" class="toggle-password" data-target="confirmPassword">
+                                <i class="fa-solid fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="registerMessage" class="register-message"></div>
+
+                    <button type="submit" class="register-btn">
+                        <i class="fa-solid fa-arrow-right"></i> Create Account
+                    </button>
+
+                </form>
+
+                <p class="login-link">
+                    Already have an account? <a href="login.html">Sign In</a>
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="../assets/JS/main.js"></script>
+    <script src="../assets/JS/register.js"></script>
+
+</body>
+</html>

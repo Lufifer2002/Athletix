@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gear Shop | Athletix</title>
+
+    <link rel="stylesheet" href="../assets/Css/Style.css">
+    <link rel="stylesheet" href="../assets/Css/shop.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="../index.html" class="logo">
+                <i class="fa-solid fa-bolt"></i>
+                ATHLETIX<span>.</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="sports.html">Sports</a></li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Get Started</a>
+            </div>
+
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Shop Hero -->
+        <section class="shop-hero">
+            <div class="container shop-hero-content">
+                <span class="shop-tag">ATHLETIX EQUIPMENT STORE</span>
+
+                <h1>Gear Up.<br><span>Play Better.</span></h1>
+
+                <p>
+                    Find the right equipment for your game.
+                    Buy or rent quality sports gear at Athletix.
+                </p>
+
+                <a href="#products" class="shop-hero-btn">Explore Equipment</a>
+            </div>
+        </section>
+
+        <!-- Shop Products -->
+        <section class="shop-section" id="products">
+
+            <div class="container">
+
+                <div class="shop-heading">
+                    <div>
+                        <span class="shop-tag">OUR COLLECTION</span>
+                        <h2>Sports Equipment</h2>
+                        <p>Everything you need to enjoy your favourite sport.</p>
+                    </div>
+                </div>
+
+                <!-- Search and Filters -->
+                <div class="shop-controls">
+
+                    <div class="shop-search">
+                        <input
+                            type="search"
+                            id="productSearch"
+                            placeholder="Search sports equipment..."
+                        >
+                    </div>
+
+                    <div class="category-filters">
+                        <button class="filter-btn active" data-category="all">All</button>
+                        <button class="filter-btn" data-category="football">Football</button>
+                        <button class="filter-btn" data-category="basketball">Basketball</button>
+                        <button class="filter-btn" data-category="tennis">Tennis</button>
+                        <button class="filter-btn" data-category="badminton">Badminton</button>
+                        <button class="filter-btn" data-category="cricket">Cricket</button>
+                        <button class="filter-btn" data-category="accessories">Accessories</button>
+                    </div>
+
+                </div>
+
+                <!-- Product Count -->
+                <div class="product-results">
+                    <p id="productCount">Showing all products</p>
+                </div>
+
+                <!-- Products will be displayed here -->
+                <div class="product-grid" id="productGrid"></div>
+
+                <div class="no-products" id="noProducts" hidden>
+                    <h3>No products found</h3>
+                    <p>Try another search or category.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Shop Benefits -->
+        <section class="shop-benefits">
+            <div class="container benefits-grid">
+
+                <div class="benefit-card">
+                    <span>01</span>
+                    <h3>Quality Equipment</h3>
+                    <p>Sports gear for your training and matches.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <span>02</span>
+                    <h3>Buy or Rent</h3>
+                    <p>Choose to purchase or rent selected equipment.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <span>03</span>
+                    <h3>Easy Shopping</h3>
+                    <p>Find your equipment in one convenient place.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-about">
+                    <a href="../index.html" class="logo footer-logo">
+                        <i class="fa-solid fa-bolt"></i>
+                        ATHLETIX<span>.</span>
+                    </a>
+                    <p>Your all-in-one sports booking platform. Discover facilities, book games and explore sports equipment.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="../index.html">Home</a>
+                    <a href="sports.html">Sports</a>
+                    <a href="facilities.html">Facilities</a>
+                    <a href="booking.html">Booking</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Our Services</h3>
+                    <a href="shop.html">Sports Shop</a>
+                    <a href="cart.html">Shopping Cart</a>
+                    <a href="register.html">Create Account</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Contact</h3>
+                    <p><i class="fa-solid fa-envelope"></i> info@athletix.com</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Kathmandu, Nepal</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2026</span> Athletix. All Rights Reserved.</p>
+                <p>Designed for Sports Enthusiasts.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="../assets/JS/main.js"></script>
+    <script src="../assets/JS/shop.js"></script>
+
+</body>
+</html>

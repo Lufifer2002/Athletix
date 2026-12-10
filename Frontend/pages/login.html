@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Athletix</title>
+
+    <link rel="stylesheet" href="../assets/Css/Style.css">
+    <link rel="stylesheet" href="../assets/Css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="login-body">
+
+    <div class="login-wrapper">
+
+        <!-- Left Panel (Form) -->
+        <div class="login-left">
+            <div class="login-form-box">
+
+                <a href="../index.html" class="login-logo">
+                    <i class="fa-solid fa-bolt"></i> ATHLETIX<span>.</span>
+                </a>
+
+                <div class="form-header">
+                    <span class="login-tag">WELCOME BACK</span>
+                    <h1>Sign In to <span>Athletix</span></h1>
+                    <p>Book your next game in seconds.</p>
+                </div>
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" id="email" placeholder="your@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">
+                            Password
+                            <a href="#" class="forgot-link">Forgot password?</a>
+                        </label>
+                        <div class="input-wrapper password-wrapper">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="password" placeholder="Enter your password" required>
+                            <button type="button" class="toggle-password" data-target="password">
+                                <i class="fa-solid fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="loginMessage" class="login-message"></div>
+
+                    <button type="submit" class="login-btn">
+                        <i class="fa-solid fa-arrow-right"></i> Sign In
+                    </button>
+
+                </form>
+
+                <p class="register-link">
+                    Don't have an account? <a href="register.html">Create one</a>
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Right Panel (Image) -->
+        <div class="login-right">
+            <div class="login-right-content">
+                <h2>Play More.<br>Stress <span>Less.</span></h2>
+                <p>Access top-rated sports facilities near you and book your slot in just a few clicks.</p>
+
+                <ul class="login-perks">
+                    <li><i class="fa-solid fa-circle-check"></i> 6+ sports available</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Flexible time slots</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Secure & fast booking</li>
+                </ul>
+            </div>
+
+            <div class="login-right-footer">
+                New here? <a href="register.html">Create an account</a>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="../assets/JS/main.js"></script>
+    <script src="../assets/JS/login.js"></script>
+
+</body>
+</html>
